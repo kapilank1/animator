@@ -1,4 +1,3 @@
-# animator
 # Animator: a programmable physics sandbox
 
 Animator is a browser app for **program-generated animated drawings**. You write a
